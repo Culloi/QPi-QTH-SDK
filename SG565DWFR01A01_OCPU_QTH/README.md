@@ -92,3 +92,9 @@ make clean && make OPEN
 - 保留 `.output/` 与 `qthsdk/extdeps/` 的相对位置，以便程序加载动态库。
 - 在同一工作目录启动应用，保留该设备的 `qth_config.bin` 和 `qth_config_BAK.bin`。请勿跨设备复制认证文件。
 - 仅在本地填写产品凭据。提交代码前检查源码变更，避免提交密钥、编译产物、设备配置和敏感日志。
+
+# 技术支持与贡献
+
+如在使用过程中遇到问题，欢迎在 [移远官方论坛](https://forumschinese.quectel.com/c/quectel-pi/58) 提交技术咨询，我们的技术支持团队将为您提供帮助。
+
+欢迎提交 Issue 反馈问题或 Pull Request 贡献代码改进！
